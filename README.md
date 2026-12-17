@@ -1,3 +1,11 @@
+> **Recruiter quick view**  
+> Telco customer churn analysis, churn drivers, classification and retention recommendations.  
+> **Core stack:** Python · SQL · scikit-learn · Power BI  
+> **Project type:** Portfolio / learning project. See the sections below for dataset provenance, implementation details, setup and limitations.  
+> **Author:** Syed Mohammed Saad · [Portfolio](https://syedmohammedsaad.github.io) · [GitHub](https://github.com/syedmohammedsaad)
+
+---
+
 # Customer Churn Prediction & Retention Analytics
 
 ## Project Overview
