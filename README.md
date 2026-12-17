@@ -189,6 +189,16 @@ Customer_Churn_Prediction_Project/
 ![Confusion Matrix](images/Confusion_Matrix.png)
 
 
+## Getting Started
+
+1. Clone this repository and open the project folder.
+2. Create and activate a Python virtual environment.
+3. Install the dependencies with `pip install -r requirements.txt`.
+4. Place the Telco Customer Churn CSV in `data/raw/` (the dataset is not guaranteed to be bundled with the repository).
+5. Explore `notebooks/churn_analysis.ipynb` for the analysis, review the SQL queries in `sql/`, and open the Power BI report in `powerbi/` with Power BI Desktop.
+
+The repository also contains scripts under `src/`; review their input/output paths before running them. Model accuracy is reported as 78.46% in this project README and should be interpreted alongside the confusion matrix and class-level metrics.
+
 ## Author
 
 Syed Mohammed Saad
